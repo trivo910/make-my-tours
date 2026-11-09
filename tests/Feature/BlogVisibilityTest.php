@@ -29,7 +29,13 @@ class BlogVisibilityTest extends TestCase
 
         $this->get(route('blog.show', 'published-travel-story'))
             ->assertOk()
+<<<<<<< HEAD
             ->assertSee('<link rel="canonical" href="'.route('blog.show', 'published-travel-story').'">', false)
+=======
+            ->assertSee('property="og:type" content="article"', false)
+            ->assertSee('property="og:title" content="A published travel story', false)
+            ->assertSee('property="og:url" content="' . route('blog.show', 'published-travel-story') . '"', false)
+>>>>>>> b16959270a2903b2e566be09767434b8e7768424
             ->assertSee('"@type":"BlogPosting"', false)
             ->assertSee('application/ld+json');
     }

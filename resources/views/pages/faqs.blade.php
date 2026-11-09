@@ -14,6 +14,13 @@
     <meta name="description"
         content="Find answers to frequently asked questions about Tempo Traveller, Bus Hire, Urbania rental, bookings, airport transfers and outstation travel in Mumbai.">
 
+    @include('components.open-graph', [
+        'socialTitle' => 'Travel FAQs | Make My Tours & Travels',
+        'socialDescription' => 'Find answers to frequently asked questions about Tempo Traveller, bus hire, Urbania rental, bookings, airport transfers and outstation travel in Mumbai.',
+        'socialImage' => asset('images/Friendly Travel Support Team.webp'),
+        'socialImageAlt' => 'Make My Tours & Travels customer support team',
+    ])
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
 
     <link rel="preconnect"
@@ -34,7 +41,7 @@
 
     <link rel="stylesheet"
         href="{{ asset('css/pages/faqs.css') }}">
-
+    @include('components.tagmanager')
     @vite('resources/js/app.js')
 
 </head>
@@ -512,7 +519,7 @@
                     <div class="faq-support-image">
 
                         <img
-                            src="{{ asset('images/Friendly Travel Support Team.png') }}"
+                            src="{{ asset('images/Friendly Travel Support Team.webp') }}"
                             alt="Make My Tours & Travels Customer Support">
 
                         <div class="faq-support-badge">

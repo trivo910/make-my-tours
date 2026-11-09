@@ -6,6 +6,12 @@
     <link rel="canonical" href="{{ url()->current() }}">
     <meta name="description" content="Contact Make My Tours &amp; Travels for help planning your next trip, tour, or group journey.">
     <title>Contact | Make My Tours &amp; Travels</title>
+    @include('components.open-graph', [
+        'socialTitle' => 'Contact Make My Tours & Travels',
+        'socialDescription' => 'Contact Make My Tours & Travels in Mumbai for help planning your next trip, tour, or group journey.',
+        'socialImage' => asset('images/bd-explorations-1.webp'),
+        'socialImageAlt' => 'Make My Tours & Travels serving Mumbai and beyond',
+    ])
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Heebo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,6 +19,8 @@
     <link rel="stylesheet" href="{{ asset('css/components/header.css') }}">
     <link rel="stylesheet" href="{{ asset('css/components/footer.css') }}">
     <link rel="stylesheet" href="{{ asset('css/contact.css') }}">
+    @include('components.tagmanager')
+    @include('components.googletaging')
     @vite('resources/js/app.js')
 </head>
 <body class="contact-page">

@@ -13,6 +13,13 @@
     <meta name="description"
         content="Hire a Tempo Traveller in Mumbai for family trips, weddings, corporate travel, Mumbai Darshan, airport transfers and outstation journeys. Get a quote from Make My Tours & Travels.">
 
+    @include('components.open-graph', [
+        'socialTitle' => 'Tempo Traveller Hire in Mumbai | Make My Tours & Travels',
+        'socialDescription' => 'Hire a Tempo Traveller in Mumbai for family trips, weddings, corporate travel, Mumbai Darshan, airport transfers and outstation journeys.',
+        'socialImage' => asset('images/tempo1.webp'),
+        'socialImageAlt' => 'Tempo Traveller available for hire in Mumbai',
+    ])
+
     <meta name="keywords"
         content="Tempo Traveller Hire in Mumbai, Tempo Traveller on Rent in Mumbai, Tempo Traveller Rental Mumbai, 12 Seater Tempo Traveller Mumbai, Tempo Traveller for Outstation">
 
@@ -26,7 +33,7 @@
     <link rel="stylesheet" href="{{ asset('css/components/header.css') }}">
     <link rel="stylesheet" href="{{ asset('css/components/footer.css') }}">
     <link rel="stylesheet" href="{{ asset('css/pages/tempo-traveller-hire.css') }}">
-
+    @include('components.tagmanager')
     @vite('resources/js/app.js')
 </head>
 
@@ -224,7 +231,7 @@
                 <div class="tt-image-box">
 
                     <img
-                        src="{{ asset('images/tempo1.png') }}"
+                        src="{{ asset('images/tempo1.webp') }}"
                         alt="Tempo Traveller hire in Mumbai">
 
                     <div class="tt-floating-card top-card">

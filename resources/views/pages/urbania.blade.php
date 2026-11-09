@@ -16,6 +16,13 @@
     <meta name="description"
         content="Hire a premium Urbania in Mumbai for family trips, corporate travel, weddings, airport transfers, Mumbai Darshan and outstation journeys. Comfortable AC Urbania with experienced driver.">
 
+    @include('components.open-graph', [
+        'socialTitle' => 'Urbania Hire in Mumbai | Urbania Rental with Driver',
+        'socialDescription' => 'Hire a premium Urbania in Mumbai for family trips, corporate travel, weddings, airport transfers, Mumbai Darshan and outstation journeys.',
+        'socialImage' => asset('images/mb-explorations-2.webp'),
+        'socialImageAlt' => 'Comfortable group travel with Make My Tours & Travels',
+    ])
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
 
     <link rel="preconnect"
@@ -36,7 +43,7 @@
 
     <link rel="stylesheet"
         href="{{ asset('css/pages/urbania.css') }}">
-
+    @include('components.tagmanager')
     @vite('resources/js/app.js')
 
 </head>
@@ -176,7 +183,7 @@
                 <div class="urbania-image-box">
 
                     <img
-                        src="{{ asset('images/mb-explorations-2.png') }}"
+                        src="{{ asset('images/mb-explorations-2.webp') }}"
                         alt="Urbania Hire in Mumbai">
 
                     <div class="urbania-floating-card urbania-floating-top">
@@ -820,7 +827,7 @@
                     <div class="urbania-why-image">
 
                         <img
-                            src="{{ asset('images/make-my-why-choose-us.png') }}"
+                            src="{{ asset('images/make-my-why-choose-us.webp') }}"
                             alt="Urbania Rental Service Mumbai">
 
                     </div>
