@@ -3,6 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="{{ url()->current() }}">
     <meta name="description" content="Discover Mumbai and travel in comfort with Make My Tours & Travels. Book buses, tempo travellers and tailored city tours.">
     <title>Make My Tours &amp; Travels | Your Trusted Travel Partner Since 2008</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">

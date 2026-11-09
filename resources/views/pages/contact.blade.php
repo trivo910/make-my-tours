@@ -3,6 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="{{ url()->current() }}">
     <meta name="description" content="Contact Make My Tours &amp; Travels for help planning your next trip, tour, or group journey.">
     <title>Contact | Make My Tours &amp; Travels</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">

@@ -7,6 +7,8 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
+    <link rel="canonical" href="{{ url()->current() }}">
+
     <title>
         Bus Hire in Mumbai | AC & Non-AC Bus Rental | Make My Tours & Travels
     </title>

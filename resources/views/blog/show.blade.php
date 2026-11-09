@@ -1,6 +1,5 @@
 @extends('blog.layout')
 @section('seo')
-    <link rel="canonical" href="{{ $canonical }}">
     <meta name="robots" content="{{ $post->robots_index }},{{ $post->robots_follow }}">
     <meta property="og:type" content="article"><meta property="og:title" content="{{ $post->og_title ?: $title }}"><meta property="og:description" content="{{ $post->og_description ?: $description }}"><meta property="og:url" content="{{ $canonical }}">@if($ogImage)<meta property="og:image" content="{{ str_starts_with($ogImage,'http') ? $ogImage : asset($ogImage) }}">@endif<meta property="article:published_time" content="{{ $post->published_at->toIso8601String() }}">
     <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{ $post->og_title ?: $title }}"><meta name="twitter:description" content="{{ $post->og_description ?: $description }}">@if($ogImage)<meta name="twitter:image" content="{{ str_starts_with($ogImage,'http') ? $ogImage : asset($ogImage) }}">@endif

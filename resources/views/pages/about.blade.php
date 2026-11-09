@@ -3,6 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="{{ url()->current() }}">
     <meta name="description" content="Learn about Make My Tours &amp; Travels, Mumbai's trusted AC bus, non-AC bus, and tempo traveller rental service since 2008.">
     <title>About – Make My Tours &amp; Travels</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">

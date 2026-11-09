@@ -24,10 +24,12 @@ class BlogVisibilityTest extends TestCase
 
         $this->get(route('blog.index'))
             ->assertOk()
+            ->assertSee('<link rel="canonical" href="'.route('blog.index').'">', false)
             ->assertSee('A published travel story');
 
         $this->get(route('blog.show', 'published-travel-story'))
             ->assertOk()
+            ->assertSee('<link rel="canonical" href="'.route('blog.show', 'published-travel-story').'">', false)
             ->assertSee('"@type":"BlogPosting"', false)
             ->assertSee('application/ld+json');
     }
