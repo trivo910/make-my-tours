@@ -163,7 +163,7 @@
     display: flex;
     align-items: center;
     background:
-        url("../../images/tempo/tempo-hero.jpg")
+        url("../../images/tempo1.webp")
         center center / cover no-repeat;
     color: #fff;
 }
@@ -600,7 +600,6 @@
     border-radius: 7px;
 }
 
-
 /* =========================================================
    OCCASIONS
    ========================================================= */
@@ -831,7 +830,7 @@
             rgba(0,0,0,0.93),
             rgba(0,0,0,0.65)
         ),
-        url("../../images/tempo/tempo-cta.jpg")
+        url("../../images/tempo1.webp")
         center / cover no-repeat;
     color: #fff;
 }
@@ -999,7 +998,7 @@
     }
 
     .tt-destination-grid {
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .tt-two-column {

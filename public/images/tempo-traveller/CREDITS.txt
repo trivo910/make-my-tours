@@ -1,0 +1,69 @@
+Third-party image credits for the Tempo Traveller Hire page
+
+The following images are from Wikimedia Commons. Please retain these credits
+and comply with the linked license if redistributing the image files.
+
+force-traveller-26.jpg
+  Force Motors - Traveller 26
+  Author: Biswarup Ganguly
+  License: CC BY 3.0
+  Source: https://commons.wikimedia.org/wiki/File:Force_Motors_-_Traveller_26_-_Agra_2014-05-14_4222.JPG
+  Note: The pictured vehicle is a 26-seater, used here as a larger group-vehicle
+  image; it is not verified as the exact 20-seater model.
+
+tempo-luxury.jpg
+  Force Traveller Luxury
+  Author: वंपायर (uploaded by Mr.choppers)
+  License: CC BY-SA 2.0
+  Source: https://commons.wikimedia.org/wiki/File:Force_Traveller_Luxury.jpg
+
+lonavala-rajmachi.jpg
+  Lonavala rajmachi
+  Author: Jainam oswal
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Lonavala_rajmachi.jpg
+
+mahabaleshwar.jpg
+  Venna Lake, Mahabaleshwar
+  Author: Rdglobetrekker
+  License: CC BY-SA 3.0
+  Source: https://commons.wikimedia.org/wiki/File:Venna_Lake,_Mahabaleshwar.jpg
+
+shirdi.jpg
+  Shirdi Sai Baba Samadhi
+  Author: Prime Minister's Office, Government of India
+  License: Government Open Data License - India
+  Source: https://commons.wikimedia.org/wiki/File:Shirdi_Sai_Baba_Samadhi.jpg
+
+nashik-ramkund.jpg
+  Ramkund, Nashik
+  Author: Anup Moray
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Ramkund_Nashik.jpg
+
+pune.png
+  Aga Khan Palace, Pune
+  Author: Abhishek chatterjee92
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Aga_Khan_Palace,_Pune,_India.png
+
+alibaug.jpg
+  Alibaug Beach
+  Author: Rishi Darak
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Alibaug_Beach.jpg
+
+goa.jpg
+  Anjuna Beach
+  Author: Nikhilb239
+  License: CC BY 3.0
+  Source: https://commons.wikimedia.org/wiki/File:Anjuna_Beach_25012016.jpg
+
+konkan-tarkarli.jpg
+  Tarkarli Beach - Konkan India
+  Author: Asifkhan31416
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Tarkarli_Beach_-_Konkan_India.JPG
+
+The images are used without edits to the image files. CSS object-fit styling may
+crop them for the existing page image areas.

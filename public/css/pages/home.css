@@ -99,12 +99,17 @@ img {
     line-height: 1.08;
 }
 
+.hero-title-break {
+    display: block;
+}
+
 .hero-description {
     max-width: 515px;
     margin: 0;
     color: rgba(255, 255, 255, .9);
     font-size: 14px;
     line-height: 1.7;
+    text-align: justify;
 }
 
 .hero-actions {
@@ -387,7 +392,7 @@ img {
 
 .stat strong {
     font-family: "Barlow", Arial, sans-serif;
-    font-size: 26px;
+    font-size: 20px;
     line-height: 1.05;
 }
 
@@ -645,21 +650,9 @@ img {
     padding-bottom: 10px;
 }
 
-.vehicle-price {
-    margin: 0 0 11px;
-    color: var(--brand-orange);
-    font-size: 17px;
-    font-weight: 700;
-    line-height: 1.3;
-}
-
-.vehicle-price small {
-    font-size: 10px;
-}
-
-.vehicle-details ul {
+.vehicle-specs {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 6px 8px;
     margin: 0 0 15px;
     padding: 0;
@@ -669,7 +662,7 @@ img {
     text-align: left;
 }
 
-.vehicle-details li::before {
+.vehicle-specs li::before {
     margin-right: 6px;
     color: var(--brand-orange);
     content: "▪";
@@ -731,36 +724,31 @@ img {
     box-shadow: 0 5px 14px rgba(0, 0, 0, .08);
 }
 
-.stars {
-    color: #ffb82e;
-    font-size: 22px;
-    letter-spacing: 2px;
+.testimonial-card h3 {
+    margin: 0 0 8px;
+    font-family: "Barlow", Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.25;
 }
 
 .testimonial-card > p {
-    min-height: 62px;
-    margin: 7px 0 11px;
+    margin: 0;
     color: var(--muted);
     font-size: 15px;
     line-height: 1.65;
 }
 
-.reviewer {
-    display: flex;
-    align-items: center;
-    gap: 11px;
-}
-
-.reviewer img {
-    width: 54px;
-    height: 54px;
-    border-radius: 50%;
-    object-fit: cover;
-}
-
-.reviewer strong {
-    font-family: "Barlow", Arial, sans-serif;
-    font-size: 16px;
+.about-copy > p:not(.section-kicker),
+.why-content > p:not(.section-kicker),
+.photo-callout > p,
+.service-card > p,
+.journey-copy > p:not(.section-kicker),
+.fleet-heading > p,
+.testimonial-card > p,
+.footer-about > p,
+.footer-newsletter > p {
+    text-align: justify;
+    text-justify: inter-word;
 }
 
 .blog-section {
@@ -931,8 +919,12 @@ img {
         gap: 14px;
     }
 
+    .fleet-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
     .vehicle-card > img {
-        height: 160px;
+        height: 190px;
     }
 
     .vehicle-details {
@@ -978,7 +970,11 @@ img {
     }
 
     .hero h1 {
-        font-size: clamp(35px, 10vw, 47px);
+        font-size: clamp(32px, 8.5vw, 42px);
+    }
+
+    .hero-title-break {
+        display: inline;
     }
 
     .hero-description {
@@ -1180,10 +1176,6 @@ img {
         min-height: 160px;
     }
 
-    .testimonial-card > p {
-        min-height: 0;
-    }
-
     .blog-heading {
         margin-bottom: 23px;
     }
@@ -1196,6 +1188,21 @@ img {
         height: 220px;
     }
 
+}
+
+@media (max-width: 1024px) {
+    .hero-description,
+    .about-copy > p:not(.section-kicker),
+    .why-content > p:not(.section-kicker),
+    .photo-callout > p,
+    .service-card > p,
+    .journey-copy > p:not(.section-kicker),
+    .fleet-heading > p,
+    .testimonial-card > p,
+    .footer-about > p,
+    .footer-newsletter > p {
+        text-align: left;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {

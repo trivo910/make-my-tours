@@ -3,14 +3,14 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="canonical" href="{{ url()->current() }}">
-    <meta name="description" content="Discover Mumbai and travel in comfort with Make My Tours & Travels. Book buses, tempo travellers and tailored city tours.">
-    <title>Make My Tours &amp; Travels | Your Trusted Travel Partner Since 2008</title>
+    <link rel="canonical" href="{{ url('/') }}">
+    <meta name="description" content="Hire AC and Non-AC buses, Tempo Travellers and Urbania in Mumbai. Plan Mumbai Darshan, group tours, airport transfers or outstation travel with Make My Tours &amp; Travels.">
+    <title>Bus &amp; Tempo Traveller Hire in Mumbai | Make My Tours &amp; Travels</title>
     @include('components.open-graph', [
-        'socialTitle' => 'Make My Tours & Travels | Your Trusted Travel Partner Since 2008',
-        'socialDescription' => 'Discover Mumbai and travel in comfort with Make My Tours & Travels. Book buses, tempo travellers and tailored city tours.',
-        'socialImage' => asset('images/bd-explorations-1.webp'),
-        'socialImageAlt' => 'A Make My Tours bus at the Gateway of India in Mumbai',
+        'socialTitle' => 'Bus & Tempo Traveller Hire in Mumbai | Make My Tours & Travels',
+        'socialDescription' => 'Hire AC and Non-AC buses, Tempo Travellers and Urbania in Mumbai. Plan Mumbai Darshan, group tours, airport transfers or outstation travel.',
+        'socialImage' => asset('images/Mumbai Waterfront Tour Fleet.webp'),
+        'socialImageAlt' => 'Make My Tours & Travels coach at the Mumbai waterfront',
     ])
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,12 +30,11 @@
             @include('components.header')
             <div class="hero-inner container">
                 <div class="hero-copy">
-                    <!-- <p class="eyebrow">Travel better. Go further.</p> -->
-                    <h1>Make My Tours &amp; Travels<br>Your Trusted Travel Partner Since 2008</h1>
-                    <p class="hero-description">Welcome to Mumbai Explorations, where we strive to provide our guests with a richer, more nuanced understanding of the vibrant city of Mumbai through our thoughtfully curated day tours.</p>
+                    <h1>Make My Tours &amp; Travels<span class="hero-title-break"> &ndash; Your Trusted Travel Partner Since 2008</span></h1>
+                    <p class="hero-description">Make My Tours &amp; Travels offers reliable bus rental and travel services in Mumbai for family outings, corporate trips, weddings, school excursions, sightseeing tours and outstation journeys. Choose from our range of AC buses, Non-AC buses and Tempo Travellers for comfortable group travel across Mumbai and beyond.</p>
                     <div class="hero-actions">
                         <a class="button button-orange" href="#booking">Get Started</a>
-                        <a class="play-link" href="#journey"><span class="play-icon" aria-hidden="true">▶</span> Play Video</a>
+                        <a class="play-link" href="#services"><span class="play-icon" aria-hidden="true">→</span> Explore Services</a>
                     </div>
                 </div>
             </div>
@@ -95,7 +94,7 @@
                     <small class="booking-field-error" id="booking-time-error" data-booking-error-for="time_slot" @if(!$errors->has('time_slot')) hidden @endif>{{ $errors->first('time_slot') }}</small>
                 </label>
                 <label>
-                    <span>Seat <i aria-hidden="true">*</i></span>
+                    <span>Seats <i aria-hidden="true">*</i></span>
                     <input id="booking-seats" type="number" min="1" max="60" name="seats" value="{{ old('seats') }}" placeholder="Select Seat" aria-label="Number of seats" required @error('seats') aria-invalid="true" aria-describedby="booking-seats-error" @enderror>
                     <small class="booking-field-error" id="booking-seats-error" data-booking-error-for="seats" @if(!$errors->has('seats')) hidden @endif>{{ $errors->first('seats') }}</small>
                 </label>
@@ -120,7 +119,7 @@
                     <input id="booking-website" name="website" type="text" tabindex="-1" autocomplete="off">
                 </div>
                 <button class="button button-orange booking-submit" type="submit" data-booking-submit>
-                    <span data-booking-submit-label>Submit Button</span>
+                    <span data-booking-submit-label>Send Enquiry</span>
                     <span class="booking-submit-loading" data-booking-submit-loading hidden><span class="booking-spinner" aria-hidden="true"></span>Sending...</span>
                 </button>
             </form>
@@ -128,18 +127,18 @@
 
         <section class="about-section section-space container" id="about">
             <div class="about-copy">
-                <p class="section-kicker">About Company</p>
-                <h2>Welcome to <span>Mumbai</span><br>Explorations</h2>
-                <p>We strive to provide our guests with a richer, more nuanced understanding of the vibrant city of Mumbai through our thoughtfully curated day tours. Our unique offerings blend the well-known landmarks with off-the-beaten-path treasures that even lifelong Mumbaikars may not have discovered. With experiences like our engaging Bicycle Tour, participants traverse iconic sights such as the Gateway of India and CST Station while also uncovering hidden gems like Sassoon Dock and the Bombay Panjrapole cow sanctuary. Each tour is meticulously designed to help you connect deeply with Mumbai’s culture and history.</p>
-                <p>At Mumbai Explorations, we believe in making a positive impact on the local community. That’s why we reinvest 80% of our profits—approximately 30% of our total revenue—back into initiatives that support sustainable development within the neighborhoods we explore. By choosing us, you’re not just discovering Mumbai; you’re also contributing to its growth and enriching lives in the very communities you visit. Join us for an unforgettable journey through this dynamic city!</p>
-                <a class="button button-orange button-small" href="#why-us">More About Us</a>
+                <p class="section-kicker">About Make My Tours &amp; Travels</p>
+                <h2>Group Travel Made Easier in <span>Mumbai</span></h2>
+                <p>Make My Tours &amp; Travels helps individuals, families and groups plan local journeys and outstation trips from Mumbai. Choose from AC and Non-AC bus hire, Tempo Traveller hire and Urbania rental for travel shaped around your route and group.</p>
+                <p>From Mumbai Darshan and family tours to corporate travel, wedding guest transport, school trips and airport transfers, share your itinerary with our team to discuss a suitable vehicle and travel plan.</p>
+                <a class="button button-orange button-small" href="{{ url('/about') }}">Learn About Our Company</a>
             </div>
             <div class="about-gallery">
-                <img class="about-main-image" src="{{ asset('images/bd-explorations-1.webp') }}" alt="A tour bus visiting the Gateway of India">
-                <img class="about-inset-image" src="{{ asset('images/mb-explorations-2.webp') }}" alt="A traveller enjoying a Mumbai bus tour">
+                <img class="about-main-image" src="{{ asset('images/Mumbai Waterfront Tour Fleet.webp') }}" alt="Make My Tours &amp; Travels coach on a Mumbai road">
+                <img class="about-inset-image" src="{{ asset('images/mb-explorations-2.webp') }}" alt="Passenger looking out from a bus while travelling in Mumbai">
                 <div class="experience-badge">
                     <span class="badge-icon" aria-hidden="true">◎</span>
-                    <span><strong>15<sup>+</sup></strong><small>Years Experience</small></span>
+                    <span><strong>Mumbai</strong><small>Travel services</small></span>
                 </div>
             </div>
         </section>
@@ -149,65 +148,65 @@
             <div class="why-panel">
                 <div class="why-content">
                     <p class="section-kicker">Why Choose Us</p>
-                    <h2>Make My Tours &amp; Travels –<br>Trusted Since 2008</h2>
-                    <p>Make My Tours &amp; Travels offers comfortable journeys with well-maintained vehicles, experienced drivers, and carefully planned tours, ensuring every trip is safe, convenient, and memorable.</p>
+                    <h2>Travel Options for Your Group and Route</h2>
+                    <p>Compare bus, Tempo Traveller and Urbania hire for local travel in Mumbai or journeys beyond the city. Share your trip details and our team can help you enquire about a suitable option.</p>
                     <div class="stats-grid">
-                        <div class="stat"><span aria-hidden="true">♧</span><strong>15<sup>+</sup></strong><small>Years of Experience</small></div>
-                        <div class="stat"><span aria-hidden="true">▣</span><strong>5000<sup>+</sup></strong><small>Happy Travelers</small></div>
-                        <div class="stat"><span aria-hidden="true">♙</span><strong>1000<sup>+</sup></strong><small>Successful Tours</small></div>
-                        <div class="stat"><span aria-hidden="true">♧</span><strong>8000<sup>+</sup></strong><small>Customer Satisfaction</small></div>
+                        <div class="stat"><span aria-hidden="true">♧</span><strong>Bus hire</strong><small>AC and Non-AC options</small></div>
+                        <div class="stat"><span aria-hidden="true">▣</span><strong>Group travel</strong><small>Family, school and corporate trips</small></div>
+                        <div class="stat"><span aria-hidden="true">♙</span><strong>Local journeys</strong><small>Mumbai Darshan and airport transfers</small></div>
+                        <div class="stat"><span aria-hidden="true">♧</span><strong>Outstation</strong><small>Travel from Mumbai to your destination</small></div>
                     </div>
                 </div>
             </div>
             <aside class="photo-callout">
-                <h3>Travel with Make My Tours &amp; Travels</h3>
-                <p>Experience comfortable, reliable, and affordable tours with our dedicated team, ensuring every journey is smooth, enjoyable, and memorable from start to finish.</p>
-                <a href="#booking">Book Your Tour <span aria-hidden="true">→</span></a>
+                <h3>Planning a Group Journey?</h3>
+                <p>Tell us where you are going, when you plan to travel and how many people are in your group.</p>
+                <a href="#booking">Send a Travel Enquiry <span aria-hidden="true">→</span></a>
             </aside>
         </section>
 
         <section class="services-section section-space container" id="services">
             <div class="section-heading centered">
                 <p class="section-kicker">Our Services</p>
-                <h2>Explore Our <span>Travel</span> Services</h2>
-                <p>Make My Tours &amp; Travels offers reliable and comfortable travel solutions for families, tourists, corporate groups, and special occasions with professional service and affordable pricing.</p>
+                <h2>Travel Services in <span>Mumbai</span></h2>
+                <p>Choose a vehicle for city travel, a special occasion or an outstation journey. Contact us with your route and group details to make an enquiry.</p>
             </div>
             <div class="services-grid">
                 <article class="service-card">
                     <span class="service-icon" aria-hidden="true">♧</span>
-                    <h3>Wedding Guests</h3>
-                    <p>Comfortable transportation for wedding guests with punctual service and spacious vehicles for every celebration.</p>
-                    <a href="#booking">Learn More <span aria-hidden="true">→</span></a>
+                    <h3>AC &amp; Non-AC Bus Hire</h3>
+                    <p>Arrange bus hire in Mumbai for group outings, events, school trips and outstation travel.</p>
+                    <a href="{{ url('/bus-hire') }}">Explore Bus Hire <span aria-hidden="true">→</span></a>
                 </article>
                 <article class="service-card featured">
                     <span class="service-icon" aria-hidden="true">▱</span>
-                    <h3>Corporate Travelers</h3>
-                    <p>Professional transport solutions for business meetings, corporate events, conferences, and employee travel.</p>
-                    <a href="#booking">Learn More <span aria-hidden="true">→</span></a>
+                    <h3>Tempo Traveller Hire</h3>
+                    <p>Explore Tempo Traveller options for family tours, weddings, group outings and outstation journeys.</p>
+                    <a href="{{ url('/tempo-traveller-hire') }}">Explore Tempo Travellers <span aria-hidden="true">→</span></a>
                 </article>
                 <article class="service-card">
                     <span class="service-icon" aria-hidden="true">♧</span>
-                    <h3>Private Travelers</h3>
-                    <p>Flexible travel options for families, friends, and individuals seeking safe and comfortable journeys.</p>
-                    <a href="#booking">Learn More <span aria-hidden="true">→</span></a>
+                    <h3>Urbania Hire</h3>
+                    <p>Ask about Urbania hire in Mumbai for your planned group journey.</p>
+                    <a href="{{ url('/urbania') }}">Explore Urbania Hire <span aria-hidden="true">→</span></a>
                 </article>
                 <article class="service-card">
                     <span class="service-icon" aria-hidden="true">✈</span>
-                    <h3>Airport Shuttles</h3>
-                    <p>Reliable airport pickup and drop services with timely arrivals and comfortable travel experiences.</p>
-                    <a href="#booking">Learn More <span aria-hidden="true">→</span></a>
+                    <h3>Mumbai Darshan &amp; Family Tours</h3>
+                    <p>Plan a Mumbai sightseeing day or a family trip with a vehicle suited to your itinerary.</p>
+                    <a href="#booking">Enquire About a Tour <span aria-hidden="true">→</span></a>
                 </article>
                 <article class="service-card">
                     <span class="service-icon" aria-hidden="true">▤</span>
-                    <h3>Tours &amp; Excursions</h3>
-                    <p>Explore Mumbai’s highlights and hidden gems with knowledgeable guides and convenient travel assistance.</p>
-                    <a href="#booking">Learn More <span aria-hidden="true">→</span></a>
+                    <h3>Corporate &amp; Wedding Travel</h3>
+                    <p>Coordinate group transport for corporate travel, events and wedding guests.</p>
+                    <a href="#booking">Enquire About Group Travel <span aria-hidden="true">→</span></a>
                 </article>
                 <article class="service-card">
                     <span class="service-icon" aria-hidden="true">♧</span>
-                    <h3>Budget Car Rental</h3>
-                    <p>Affordable car rental options for local travel, business trips, and family outings across Mumbai.</p>
-                    <a href="#booking">Learn More <span aria-hidden="true">→</span></a>
+                    <h3>Airport &amp; Outstation Travel</h3>
+                    <p>Request a vehicle for an airport transfer or an outstation trip starting in Mumbai.</p>
+                    <a href="#booking">Plan Your Journey <span aria-hidden="true">→</span></a>
                 </article>
             </div>
         </section>
@@ -215,13 +214,13 @@
         <section class="journey-banner" id="journey">
             <div class="journey-inner container">
                 <div class="journey-art">
-                    <img src="{{ asset('images/Book-Your-Journey-Today.webp') }}" alt="Make My Tours mobile booking screens">
+                    <img src="{{ asset('images/Friendly Travel Support Team.webp') }}" alt="Make My Tours &amp; Travels team member ready to help with a travel enquiry">
                 </div>
                 <div class="journey-copy">
-                    <p class="section-kicker">Book Your Journey Today</p>
-                    <h2>Travel Comfortably with<br>Make My Tours &amp; Travels</h2>
-                    <p>Whether you're planning a family trip, corporate travel, or exploring Mumbai, we make it easy to book a ride. Choose from our wide range of vehicles and enjoy a safe, reliable, and comfortable journey. With well-maintained vehicles and experienced drivers, we make every trip memorable.</p>
-                    <a class="button button-orange button-small" href="#booking">Book Now</a>
+                    <p class="section-kicker">Plan Your Journey</p>
+                    <h2>Find a Vehicle for Your Next Trip</h2>
+                    <p>Planning family travel, corporate transport, Mumbai Darshan or an outstation trip? Send your route, date and group size to enquire about bus, Tempo Traveller or Urbania hire.</p>
+                    <a class="button button-orange button-small" href="#booking">Start a Booking Enquiry</a>
                 </div>
             </div>
         </section>
@@ -232,32 +231,47 @@
                     <p class="section-kicker">Our Bus</p>
                     <h2>Our <span>Bus</span> Collection</h2>
                 </div>
-                <p>Choose from our well-maintained fleet of comfortable buses, designed to meet the travel needs of families, corporate groups, schools, tourists, and special occasions across Mumbai and beyond.</p>
-                <a class="button button-orange button-small" href="#fleet">All Vehicle</a>
+                <p>Choose from our well-maintained fleet of comfortable buses and Tempo Travellers, ideal for family outings, corporate travel, school trips, weddings, sightseeing tours and outstation journeys across Mumbai and beyond.</p>
+                <a class="button button-orange button-small" href="#services">All Vehicles</a>
             </div>
             <div class="fleet-grid">
                 <article class="vehicle-card">
-                    <img src="{{ asset('images/luxury-ac-coach.webp') }}" alt="Luxury air-conditioned coach">
+                    <img src="{{ asset('images/luxury-ac-coach.webp') }}" alt="AC tourist coach for AC bus hire in Mumbai">
                     <div class="vehicle-details">
-                        <h3>AC Bus</h3><p class="vehicle-price">₹00<small>/day</small></p>
-                        <ul><li>50 Seat</li><li>2 Driver Staff</li><li>Manual</li><li>Fully Insured</li></ul>
-                        <div class="vehicle-actions"><a class="button button-orange button-small" href="#booking" data-vehicle-type="AC Bus">Book Now</a><a href="#booking">View Details <span aria-hidden="true">➜</span></a></div>
+                        <h3>AC Bus</h3>
+                        <ul class="vehicle-specs" aria-label="AC Bus specifications">
+                            <li>50 Seat</li>
+                            <li>2 Driver Staff</li>
+                            <li>Manual</li>
+                            <li>Fully Insured</li>
+                        </ul>
+                        <div class="vehicle-actions"><a class="button button-orange button-small" href="#booking" data-vehicle-type="AC Bus">Book Now</a><a href="{{ url('/bus-hire') }}">View Details <span aria-hidden="true">➜</span></a></div>
                     </div>
                 </article>
                 <article class="vehicle-card">
-                    <img src="{{ asset('images/non-ac-bus.webp') }}" alt="Non-air-conditioned passenger bus">
+                    <img src="{{ asset('images/non-ac-bus.webp') }}" alt="Non-AC bus for group travel in Mumbai">
                     <div class="vehicle-details">
-                        <h3>Non-AC Bus</h3><p class="vehicle-price">₹00<small>/day</small></p>
-                        <ul><li>42 Seat</li><li>2 Driver Staff</li><li>Manual</li><li>Fully Insured</li></ul>
-                        <div class="vehicle-actions"><a class="button button-orange button-small" href="#booking" data-vehicle-type="Non-AC Bus">Book Now</a><a href="#booking">View Details <span aria-hidden="true">➜</span></a></div>
+                        <h3>Non-AC Bus</h3>
+                        <ul class="vehicle-specs" aria-label="Non-AC Bus specifications">
+                            <li>42 Seat</li>
+                            <li>2 Driver Staff</li>
+                            <li>Manual</li>
+                            <li>Fully Insured</li>
+                        </ul>
+                        <div class="vehicle-actions"><a class="button button-orange button-small" href="#booking" data-vehicle-type="Non-AC Bus">Book Now</a><a href="{{ url('/bus-hire') }}">View Details <span aria-hidden="true">➜</span></a></div>
                     </div>
                 </article>
                 <article class="vehicle-card">
-                    <img src="{{ asset('images/mini-but.webp') }}" alt="Tempo traveller minibus">
+                    <img src="{{ asset('images/mini-but.webp') }}" alt="Tempo Traveller for group travel in Mumbai">
                     <div class="vehicle-details">
-                        <h3>Tempo</h3><p class="vehicle-price">₹00<small>/day</small></p>
-                        <ul><li>12 Seat</li><li>1 Driver Staff</li><li>Manual</li><li>Fully Insured</li></ul>
-                        <div class="vehicle-actions"><a class="button button-orange button-small" href="#booking" data-vehicle-type="Tempo">Book Now</a><a href="#booking">View Details <span aria-hidden="true">➜</span></a></div>
+                        <h3>Tempo</h3>
+                        <ul class="vehicle-specs" aria-label="Tempo specifications">
+                            <li>12 Seat</li>
+                            <li>1 Driver Staff</li>
+                            <li>Manual</li>
+                            <li>Fully Insured</li>
+                        </ul>
+                        <div class="vehicle-actions"><a class="button button-orange button-small" href="#booking" data-vehicle-type="Tempo Traveller">Book Now</a><a href="{{ url('/tempo-traveller-hire') }}">View Details <span aria-hidden="true">➜</span></a></div>
                     </div>
                 </article>
             </div>
@@ -265,45 +279,26 @@
 
         <section class="testimonials-section" id="testimonials">
             <div class="testimonial-heading">
-                <p class="section-kicker">Our Testimonial</p>
-                <h2>What Our <span>Travelers</span> Say</h2>
-                <p>We’re proud to provide comfortable, reliable, and memorable travel experiences across Mumbai. Here’s what happy customers have to say about their journey with Make My Tours &amp; Travels.</p>
+                <p class="section-kicker">Travel with Make My Tours &amp; Travels</p>
+                <h2>Journeys Planned Around <span>Your Group</span></h2>
+                <p>From local sightseeing to travel beyond Mumbai, choose a service and share your trip details to start an enquiry.</p>
             </div>
             <div class="testimonial-grid container">
                 <article class="testimonial-card">
-                    <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-                    <p>Great experience with Make My Tours &amp; Travels. Everything was well organized, affordable, and completed on time.</p>
-                    <div class="reviewer"><img src="{{ asset('images/image-UDE7RNW-150x150-1.jpg') }}" alt=""><strong>Purnima Thakur</strong></div>
+                    <h3>Mumbai Darshan</h3>
+                    <p>Plan a city sightseeing trip with a bus or group vehicle that suits your itinerary.</p>
                 </article>
                 <article class="testimonial-card">
-                    <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-                    <p>Very well-managed trip with Make My Tours. The bus was comfortable, the driver was professional, and the journey was smooth.</p>
-                    <div class="reviewer"><img src="{{ asset('images/image-BYJDCJU-150x150-1.jpg') }}" alt=""><strong>Dhanesh Panchal</strong></div>
+                    <h3>Family &amp; Group Tours</h3>
+                    <p>Ask about vehicle hire for family holidays, school outings and group journeys.</p>
                 </article>
                 <article class="testimonial-card">
-                    <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-                    <p>Professional service, clean buses, and a great overall trip. Make My Tours &amp; Travels made our family trip enjoyable.</p>
-                    <div class="reviewer"><img src="{{ asset('images/image-4SYRQ95-150x150-1.jpg') }}" alt=""><strong>Priya Mehta</strong></div>
+                    <h3>Corporate &amp; Event Travel</h3>
+                    <p>Coordinate transport enquiries for corporate schedules, weddings and other events.</p>
                 </article>
             </div>
         </section>
 
-        <!-- <section class="blog-section section-space container" id="blog">
-            <div class="blog-heading">
-                <div class="section-heading">
-                    <p class="section-kicker">Our Bus</p>
-                    <h2>Latest <span>Articles</span> &amp; Blog</h2>
-                </div>
-                <a class="button button-orange button-small" href="#blog">Show All Blog</a>
-            </div>
-            <article class="blog-card">
-                <a class="blog-image" href="#blog" aria-label="Read Hello world"></a>
-                <span class="blog-tag">Uncategorized</span>
-                <h3>Hello world!</h3>
-                <p>Welcome to WordPress. This is your first post. Edit or delete it, then start writing!</p>
-                <a class="text-link" href="#blog">Read More <span aria-hidden="true">→</span></a>
-            </article>
-        </section> -->
     </main>
 
     @include('components.footer')

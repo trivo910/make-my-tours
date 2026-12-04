@@ -291,7 +291,7 @@
                         <div class="fleet-image">
 
                             <img
-                                src="{{ asset('images/tempo/12-seater-tempo.jpg') }}"
+                                src="{{ asset('images/mini-but.webp') }}"
                                 alt="12 Seater Tempo Traveller in Mumbai">
 
                         </div>
@@ -327,7 +327,7 @@
                         <div class="fleet-image">
 
                             <img
-                                src="{{ asset('images/tempo/17-seater-tempo.jpg') }}"
+                                src="{{ asset('images/tempo1.webp') }}"
                                 alt="17 Seater Tempo Traveller">
 
                         </div>
@@ -362,8 +362,9 @@
                         <div class="fleet-image">
 
                             <img
-                                src="{{ asset('images/tempo/20-seater-tempo.jpg') }}"
-                                alt="20 Seater Tempo Traveller">
+                                src="{{ asset('images/tempo-traveller/force-traveller-26.jpg') }}"
+                                alt="Large Force Traveller for group travel"
+                                loading="lazy">
 
                         </div>
 
@@ -397,8 +398,9 @@
                         <div class="fleet-image">
 
                             <img
-                                src="{{ asset('images/tempo/luxury-tempo.jpg') }}"
-                                alt="Luxury Tempo Traveller">
+                                src="{{ asset('images/tempo-traveller/tempo-luxury.jpg') }}"
+                                alt="Force Traveller Luxury van for premium group travel"
+                                loading="lazy">
 
                         </div>
 
@@ -535,8 +537,9 @@
                 <div class="tt-why-image">
 
                     <img
-                        src="{{ asset('images/tempo/tempo-interior.jpg') }}"
-                        alt="Comfortable Tempo Traveller interior">
+                        src="{{ asset('images/traveling-by-bus-e1656575483798.webp') }}"
+                        alt="Passenger bus interior with rows of upholstered seats and curtains"
+                        loading="lazy">
 
                 </div>
 
@@ -639,17 +642,16 @@
                 <div class="section-heading left-heading">
 
                     <span class="section-label">
-                        POPULAR OUTSTATION TRIPS
+                        MUMBAI CITY SIGHTSEEING
                     </span>
 
                     <h2>
-                        Explore Maharashtra with a
+                        Explore Mumbai City with a
                         <span>Tempo Traveller</span>
                     </h2>
 
                     <p>
-                        Planning a weekend getaway or family trip from Mumbai?
-                        Travel together comfortably in a Tempo Traveller.
+                        Discover Mumbai’s famous tourist attractions with Make My Tours &amp; Travels. Enjoy comfortable and convenient Mumbai city sightseeing in a Tempo Traveller, visiting iconic landmarks, waterfront destinations, religious places, and historic attractions with your family, friends, or group.
                     </p>
 
                 </div>
@@ -658,51 +660,75 @@
                 <div class="tt-destination-grid">
 
                     <div class="destination-card">
-                        <img src="{{ asset('images/destinations/lonavala.jpg') }}" alt="Tempo Traveller for Lonavala">
-                        <h3>Lonavala & Khandala</h3>
-                        <p>Weekend getaway from Mumbai.</p>
+                        <img
+                            src="{{ asset('images/tempo-traveller/mumbai/mumbai-chowpatty-beach.png') }}"
+                            alt="Mumbai Chowpatty beach and its seaside promenade"
+                            loading="lazy">
+                        <h3>Chowpatty</h3>
+                        <p>Enjoy Mumbai’s famous seaside promenade and vibrant beach atmosphere.</p>
                     </div>
 
                     <div class="destination-card">
-                        <img src="{{ asset('images/destinations/mahabaleshwar.jpg') }}" alt="Tempo Traveller for Mahabaleshwar">
-                        <h3>Mahabaleshwar</h3>
-                        <p>Perfect for family holidays.</p>
+                        <img
+                            src="{{ asset('images/tempo-traveller/mumbai/haji-ali-dargah-mumbai.png') }}"
+                            alt="Haji Ali Dargah surrounded by the Arabian Sea in Mumbai"
+                            loading="lazy">
+                        <h3>Haji Ali Dargah</h3>
+                        <p>Visit the iconic Haji Ali Dargah, a landmark surrounded by the Arabian Sea.</p>
                     </div>
 
                     <div class="destination-card">
-                        <img src="{{ asset('images/destinations/shirdi.jpg') }}" alt="Tempo Traveller for Shirdi">
-                        <h3>Shirdi</h3>
-                        <p>Comfortable pilgrimage journeys.</p>
+                        <img
+                            src="{{ asset('images/tempo-traveller/mumbai/marine-drive-mumbai.png') }}"
+                            alt="Marine Drive promenade and Mumbai coastal skyline"
+                            loading="lazy">
+                        <h3>Marine Drive</h3>
+                        <p>Experience the scenic Queen’s Necklace and Mumbai’s beautiful coastal views.</p>
                     </div>
 
                     <div class="destination-card">
-                        <img src="{{ asset('images/destinations/nashik.jpg') }}" alt="Tempo Traveller for Nashik">
-                        <h3>Nashik</h3>
-                        <p>Family and leisure trips.</p>
+                        <img
+                            src="{{ asset('images/tempo-traveller/mumbai/siddhivinayak-temple-mumbai.png') }}"
+                            alt="Siddhivinayak Temple, a prominent religious landmark in Mumbai"
+                            loading="lazy">
+                        <h3>Siddhivinayak Temple</h3>
+                        <p>Visit the famous Siddhivinayak Temple, one of Mumbai’s prominent religious landmarks.</p>
                     </div>
 
                     <div class="destination-card">
-                        <img src="{{ asset('images/destinations/pune.jpg') }}" alt="Tempo Traveller for Pune">
-                        <h3>Pune</h3>
-                        <p>Convenient group transportation.</p>
+                        <img
+                            src="{{ asset('images/tempo-traveller/mumbai/gateway-of-india-mumbai.png') }}"
+                            alt="Gateway of India overlooking Mumbai’s waterfront"
+                            loading="lazy">
+                        <h3>Gateway of India</h3>
+                        <p>Explore Mumbai’s iconic Gateway of India overlooking the waterfront.</p>
                     </div>
 
                     <div class="destination-card">
-                        <img src="{{ asset('images/destinations/alibaug.jpg') }}" alt="Tempo Traveller for Alibaug">
-                        <h3>Alibaug</h3>
-                        <p>Beach trips and weekend getaways.</p>
+                        <img
+                            src="{{ asset('images/tempo-traveller/mumbai/cst-mumbai.png') }}"
+                            alt="Historic Chhatrapati Shivaji Maharaj Terminus in Mumbai"
+                            loading="lazy">
+                        <h3>CST</h3>
+                        <p>Discover the historic Chhatrapati Shivaji Maharaj Terminus and its grand architecture.</p>
                     </div>
 
                     <div class="destination-card">
-                        <img src="{{ asset('images/destinations/goa.jpg') }}" alt="Tempo Traveller for Goa">
-                        <h3>Goa</h3>
-                        <p>Long group road trips.</p>
+                        <img
+                            src="{{ asset('images/tempo-traveller/mumbai/taj-mahal-palace-mumbai.png') }}"
+                            alt="The Taj Mahal Palace Hotel near the Gateway of India in Mumbai"
+                            loading="lazy">
+                        <h3>Taj Mahal Palace Hotel</h3>
+                        <p>Admire the iconic Taj Mahal Palace Hotel near the Gateway of India.</p>
                     </div>
 
                     <div class="destination-card">
-                        <img src="{{ asset('images/destinations/konkan.jpg') }}" alt="Tempo Traveller for Konkan">
-                        <h3>Konkan</h3>
-                        <p>Explore beaches and scenic routes.</p>
+                        <img
+                            src="{{ asset('images/tempo-traveller/mumbai/bandra-worli-sea-link-mumbai.png') }}"
+                            alt="Bandra-Worli Sea Link curving across Mumbai’s coastal skyline"
+                            loading="lazy">
+                        <h3>Bandra-Worli Sea Link</h3>
+                        <p>Enjoy views of Mumbai’s impressive sea link and modern coastal skyline.</p>
                     </div>
 
                 </div>
